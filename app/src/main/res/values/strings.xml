@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Currency App</string>
+    <string name="filter_hint">Currency filter (for example: USD)</string>
+    <string name="usd">USD</string>
+    <string name="eur">EUR</string>
+    <string name="uah">UAH</string>
+    <string name="pln">PLN</string>
+</resources>
